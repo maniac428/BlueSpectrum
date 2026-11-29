@@ -28,3 +28,10 @@ Windows 11에서 PC 재생 소리에 반응하는 좌·우 청색 스펙트럼 �
 왼쪽 ±12 눈금은 외형 재현용이며 PC 소리를 조절하지 않습니다. 오른쪽 0–36 눈금과 상승·하강 시간은 원기기에 맞춰 계측한 값이 아닙니다. 모노는 양쪽에 같은 신호를 표시하고 다채널은 전면 좌·우를 표시합니다.
 
 소스 빌드 안내는 `build.ps1`에 있습니다. 제3자 구성 요소의 고지는 `THIRD-PARTY-NOTICES.md`와 `licenses/`에 있습니다. 앱 자체의 사용 허가 라이선스는 아직 지정하지 않았습니다.
+
+
+---
+
+<sub>검색어 · Search keywords<br>
+한국어: PC 소리 시각화 · 윈도우 오디오 스펙트럼 분석기 · 스테레오 음악 시각화 · 테크닉스 SH-8057<br>
+English: Windows audio spectrum analyzer · PC sound visualizer · stereo music visualization · Technics SH-8057</sub>
