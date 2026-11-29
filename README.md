@@ -2,13 +2,25 @@
 
 Windows 11에서 PC 재생 소리에 반응하는 좌·우 청색 스펙트럼 애널라이저입니다. Technics SH-8057의 두 표시창을 참고했습니다.
 
-![좌우 청색 스펙트럼 표시 예시](assets/preview-v1.8.png)
+## 동작 예시 / Preview
+
+![좌우 청색 스펙트럼 표시 예시 / Stereo spectrum display example](assets/preview-v1.8.png)
 
 *합성 오디오로 만든 화면 예시입니다. 프로그램은 실행 중 PC 재생 소리를 실시간으로 분석합니다.*
 
-## 다운로드
+## 실행 안내 / Quick start
 
-공개 배포본은 [릴리스 페이지](https://github.com/maniac428/BlueSpectrum/releases/latest)에서 받으세요. ZIP을 풀고 `BlueSpectrum.exe`를 실행하면 됩니다. 별도 .NET 설치는 필요하지 않습니다.
+### 설치 및 사용
+
+1. Windows 11에서 [최신 릴리스](https://github.com/maniac428/BlueSpectrum/releases/latest)의 ZIP을 받습니다.
+2. 압축을 풀고 `BlueSpectrum.exe`를 실행합니다. 별도 .NET 설치는 필요하지 않습니다.
+3. PC에서 오디오를 재생합니다.
+
+### Installation and usage
+
+1. On Windows 11, download the ZIP from the [latest release](https://github.com/maniac428/BlueSpectrum/releases/latest).
+2. Extract it and run `BlueSpectrum.exe`. The release includes the .NET runtime.
+3. Play audio on your PC.
 
 ## 주요 기능
 
